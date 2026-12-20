@@ -9,7 +9,13 @@ const navLinks = [
   { name: 'Access', path: '/access' },
   { name: 'Growth', path: '/growth' },
   { name: 'Our Story', path: '/our-story' },
+  { name: 'News', path: '/news' },
 ];
+
+function isActive(pathname: string, path: string): boolean {
+  if (path === '/') return pathname === '/';
+  return pathname === path || pathname.startsWith(`${path}/`);
+}
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -51,7 +57,7 @@ export default function Navbar() {
               key={link.path}
               to={link.path}
               className={`uppercase tracking-[0.3em] text-sm font-medium transition-colors duration-200 ${
-                location.pathname === link.path
+                isActive(location.pathname, link.path)
                   ? 'text-[#008080]'
                   : 'text-white/80 hover:text-[#008080]'
               }`}

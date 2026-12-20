@@ -181,9 +181,9 @@ function ServicesDesktop() {
 
 export default function ServicesSection() {
   return (
-    <>
+    <div id="services">
       <ServicesMobile />
       <ServicesDesktop />
-    </>
+    </div>
   );
 }
