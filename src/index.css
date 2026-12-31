@@ -118,6 +118,17 @@
   .logo-marquee__track {
     animation: logo-marquee-scroll 48s linear infinite;
   }
+  /* Each logo carries its own scale so the NAME inside every lockup lands
+     at the same height — a stacked mark above a wordmark would otherwise
+     shrink the wordmark to a few pixels next to a single-line one. */
+  .logo-marquee img {
+    height: calc(28px * var(--logo-scale, 1));
+  }
+  @media (min-width: 768px) {
+    .logo-marquee img {
+      height: calc(36px * var(--logo-scale, 1));
+    }
+  }
   .logo-marquee:hover .logo-marquee__track {
     animation-play-state: paused;
   }
