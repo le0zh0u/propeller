@@ -59,11 +59,13 @@
   .news-prose > * + * {
     @apply mt-6;
   }
+  /* A heading is still a heading, but it does not shout louder than the
+     source it came from — bold, not black. */
   .news-prose h2 {
-    @apply text-2xl md:text-3xl font-black text-white mt-12 mb-4 tracking-tight;
+    @apply text-2xl md:text-3xl font-bold text-white mt-12 mb-4 tracking-tight;
   }
   .news-prose h3 {
-    @apply text-xl md:text-2xl font-bold text-white mt-10 mb-3;
+    @apply text-xl md:text-2xl font-semibold text-white mt-10 mb-3;
   }
   .news-prose strong {
     @apply text-white font-semibold;
@@ -103,5 +105,38 @@
   }
   .news-prose td {
     @apply border-b border-white/5 py-3;
+  }
+}
+
+/* Partner logo wall — one row, scrolling on its own */
+@layer components {
+  .logo-marquee {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  }
+  .logo-marquee__track {
+    animation: logo-marquee-scroll 48s linear infinite;
+  }
+  .logo-marquee:hover .logo-marquee__track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes logo-marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee__track {
+    animation: none;
+  }
+  .logo-marquee {
+    overflow-x: auto;
   }
 }

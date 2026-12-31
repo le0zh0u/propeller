@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ArrowDown, MapPin, MessageSquare, Handshake } from 'lucide-react';
+import { COMPANY } from '../content/site';
 
 const deliverables = [
   { num: '01', title: 'Curated Executive Expedition', desc: 'A meticulously planned itinerary featuring factory deep-dives, supplier audits, and meetings with potential investors or clients.', icon: MapPin, bg: 'bg-[#008080]' },
@@ -84,7 +85,7 @@ export default function Access() {
               <p className="text-sm text-slate-500 mt-2">(Project Fee, excluding travel expenses)</p>
             </div>
             <a
-              href="mailto:business@globalpropeller.com"
+              href={`mailto:${COMPANY.emails.business}`}
               className="group inline-flex items-center gap-3 bg-[#008080] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#3533cd] transition-colors duration-300"
             >
               Let's Talk

@@ -1,33 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Fallback copy. `pnpm build` regenerates dist/sitemap.xml from the live route
+     list (including every news article and the llms files) — see scripts/prerender.mjs. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.globalpropeller.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.globalpropeller.com/#/compass</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.globalpropeller.com/compass</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.globalpropeller.com/#/access</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.globalpropeller.com/access</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.globalpropeller.com/#/growth</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.globalpropeller.com/growth</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.globalpropeller.com/#/our-story</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.globalpropeller.com/our-story</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/news</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/privacy-policy</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/terms-of-use</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/cookie-settings</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/news/the-most-useful-humanoid-in-a-factory-may-not-need-legs</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/news/the-robot-on-this-production-line-isnt-the-product-its-the-worker</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.globalpropeller.com/images/news/x-humanoid-assembly.jpg</image:loc>
+      <image:title>Red Envelope infographic: X-Humanoid&apos;s Beijing pilot platform, seven autonomous precision assembly tasks, planned capacity 5,000 robots per year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/news/robots-can-see-the-needle-they-still-cant-feel-the-wall</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.globalpropeller.com/images/news/pku-tactile-glove.jpg</image:loc>
+      <image:title>Red Envelope infographic: the wireless multimodal tactile glove built by Peking University and Peking University Third Hospital</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/llms.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.globalpropeller.com/llms-full.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>

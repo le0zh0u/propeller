@@ -52,6 +52,8 @@ export default function HeroSection() {
   const cagOpacity = lerp(progress, [[0, 1], [0.05, 0]]);
   // Top tagline
   const topOpacity = lerp(progress, [[0, 0], [0.1, 1]]);
+  // Headline — legible on the first frame, then hands the stage to Content 1
+  const h1Opacity = lerp(progress, [[0, 1], [0.1, 1], [0.16, 0]]);
   // Content 1 - fades out earlier to avoid overlap with Content 2
   const c1o = lerp(progress, [[0.12, 0], [0.2, 1], [0.32, 1], [0.40, 0]]);
   const c1y = lerp(progress, [[0.12, 50], [0.2, 0], [0.32, 0], [0.40, -50]]);
@@ -104,11 +106,17 @@ export default function HeroSection() {
           </span>
         </div>
 
-        {/* Hidden background text */}
-        <div className="absolute bottom-32 left-0 right-0 text-center px-8 pointer-events-none" style={{ opacity: topOpacity }}>
-          <p className="text-lg md:text-xl text-white/10 max-w-4xl mx-auto">
-            we help global innovators decode, access, and build with China's AI and Robotics ecosystem.
-          </p>
+        {/* Headline — the one line of copy that is readable on the very first
+            frame. It is the page's <h1>: the words say who PROPELLER is, and
+            they stay legible to anything that opens the site without scrolling. */}
+        <div
+          className="absolute bottom-24 md:bottom-28 left-0 right-0 text-center px-8 pointer-events-none"
+          style={{ opacity: h1Opacity }}
+        >
+          <h1 className="text-lg md:text-xl font-medium text-white/70 max-w-3xl mx-auto leading-relaxed">
+            We help global innovators decode, access, and build with China&rsquo;s AI and Robotics
+            ecosystem.
+          </h1>
         </div>
 
         {/* Content 1 */}
@@ -120,12 +128,9 @@ export default function HeroSection() {
 
         {/* Content 2 */}
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6" style={{ opacity: c2o, transform: `translateY(${c2y}px)` }}>
-          <h2 className="text-3xl md:text-5xl font-bold text-white text-center mb-4">
+          <h2 className="text-3xl md:text-5xl font-bold text-white text-center mb-8">
             Collaboration Is the New Competition.
           </h2>
-          <p className="text-lg text-slate-300 text-center max-w-xl mb-8">
-            PROPELLER helps global innovators decode, access, and build with China's AI and Robotics ecosystem.
-          </p>
           <a
             href="#footer"
             onClick={(e) => { e.preventDefault(); document.querySelector('#footer')?.scrollIntoView({ behavior: 'smooth' }); }}

@@ -1,6 +1,7 @@
 import { Outlet } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import FooterSection from '../sections/FooterSection';
+import CookieSettingsProvider from '../components/CookieSettingsProvider';
 
 export default function MainLayout() {
   return (
@@ -13,13 +14,15 @@ export default function MainLayout() {
           backgroundSize: '60px 60px',
         }}
       />
-      <Navbar />
-      <main className="relative z-[2]">
-        <Outlet />
-      </main>
-      <div className="relative z-[2]">
-        <FooterSection />
-      </div>
+      <CookieSettingsProvider>
+        <Navbar />
+        <main className="relative z-[2]">
+          <Outlet />
+        </main>
+        <div className="relative z-[2]">
+          <FooterSection />
+        </div>
+      </CookieSettingsProvider>
     </div>
   );
 }

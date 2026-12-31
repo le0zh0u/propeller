@@ -8,10 +8,6 @@ export default function News() {
     window.scrollTo(0, 0);
   }, []);
 
-  useEffect(() => {
-    document.title = 'News — PROPELLER';
-  }, []);
-
   const articles = getArticles();
 
   return (
@@ -63,9 +59,6 @@ export default function News() {
                     <div className="text-sm uppercase tracking-[0.2em] text-slate-500 font-semibold">
                       {formatDate(article.date)}
                     </div>
-                    {article.company && (
-                      <div className="text-sm text-slate-400 mt-1">{article.company}</div>
-                    )}
                   </div>
 
                   <div className="md:col-span-7">
@@ -87,20 +80,11 @@ export default function News() {
                     )}
                   </div>
 
-                  <div className="md:col-span-3 flex md:justify-end items-start">
-                    {article.cover ? (
-                      <img
-                        src={article.cover}
-                        alt=""
-                        loading="lazy"
-                        className="w-full md:w-44 aspect-[4/3] object-cover rounded-xl"
-                      />
-                    ) : (
-                      <span className="inline-flex items-center gap-2 text-sm font-semibold text-white/60 group-hover:text-[#008080] transition-colors duration-300">
-                        Read
-                        <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                      </span>
-                    )}
+                  <div className="md:col-span-3 flex md:justify-end md:pr-10 items-start">
+                    <span className="inline-flex items-center gap-2 text-sm font-semibold text-white/60 group-hover:text-[#008080] transition-colors duration-300">
+                      Read
+                      <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                    </span>
                   </div>
                 </Link>
               ))}

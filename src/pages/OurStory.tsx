@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { ArrowRight } from 'lucide-react';
+import { COMPANY } from '../content/site';
 
 /* WebGL water surface — mouse movement churns ripples that refract the depths.
    Technique: draw expanding rings to a 2D canvas → upload as a height texture →
@@ -384,7 +385,7 @@ export default function OurStory() {
                 Let's be the propeller that turns cross-border curiosity into tomorrow's breakthroughs.
               </p>
               <a
-                href="mailto:business@globalpropeller.com"
+                href={`mailto:${COMPANY.emails.business}`}
                 className="group inline-flex items-center gap-3 bg-[#3533cd] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#008080] transition-colors duration-300"
               >
                 Let's Talk

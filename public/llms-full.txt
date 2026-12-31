@@ -1,0 +1,25 @@
+# PROPELLER — full text for AI agents
+
+> The complete text of PROPELLER's three service pages and every published News article,
+> in one file. It is the expanded companion to [llms.txt](https://www.globalpropeller.com/llms.txt):
+> llms.txt tells you what the site offers, this file gives you the words themselves.
+
+Base URL: https://www.globalpropeller.com/
+
+Last updated: <!-- generated:date -->
+
+## Company
+
+<!-- company:identity -->
+
+## Contact
+
+<!-- company:contact -->
+
+## Services
+
+<!-- full:services -->
+
+## News
+
+<!-- full:news -->

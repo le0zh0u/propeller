@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { ArrowRight, ArrowDown, UserCog, Shield, DollarSign } from 'lucide-react';
+import { COMPANY } from '../content/site';
 
 const deliverables = [
   { num: '01', title: 'Fractional COO/CSO', desc: 'Active, on-the-ground management of your China-based operations, supply chain quality control, and vendor relationships.', icon: UserCog },
@@ -120,7 +121,7 @@ export default function Growth() {
               <p className="text-3xl md:text-4xl font-black text-white mt-2">$5,000 USD/month</p>
               <p className="text-sm text-slate-500 mt-2 mb-8">Retainer + 3-5% Success Fee or strategic equity</p>
               <a
-                href="mailto:business@globalpropeller.com"
+                href={`mailto:${COMPANY.emails.business}`}
                 className="group inline-flex items-center gap-3 bg-[#3533cd] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#008080] transition-colors duration-300"
               >
                 Let's Talk

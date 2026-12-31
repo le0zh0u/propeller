@@ -1,36 +1,86 @@
 # robots.txt — https://www.globalpropeller.com
-# PROPELLER: China AI & Robotics innovation intelligence.
-# Everything here is public and we actively want AI crawlers to read it.
+# PROPELLER: China AI & robotics innovation intelligence.
+#
+# Everything here is public, and we want AI systems to read it — being quoted
+# by an answer engine is the point of this site. So nothing is blocked.
+#
+# The groups below only say who is welcome, and they are kept apart on
+# purpose, because they are three different decisions:
+#
+#   1. Search and retrieval crawlers decide whether the site can appear in an
+#      answer at all. These matter most.
+#   2. Training crawlers collect content to train models. They are welcome
+#      too — but if that ever changes, block these tokens here and the search
+#      group below keeps working.
+#   3. User-triggered fetchers only fetch a page because a person asked for
+#      it in a chat window.
+#
+# One token appears once and only once, in one group — a token that shows up
+# in two groups gets the groups merged, which is how robots.txt quietly
+# stops working.
 
+# ---- everyone ----
 User-agent: *
 Allow: /
 
-# ---- AI / LLM crawlers (explicitly allowed) ----
-User-agent: GPTBot
-Allow: /
-
+# ---- search & retrieval: the crawlers an answer engine reads from ----
 User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
-User-agent: anthropic-ai
-Allow: /
-
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: SemanticBot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# ---- user-triggered fetchers ----
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: Perplexity-User
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# ---- training crawlers ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
 Allow: /
 
 User-agent: Google-Extended
@@ -69,4 +119,5 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+# ---- where the pages are listed ----
 Sitemap: https://www.globalpropeller.com/sitemap.xml

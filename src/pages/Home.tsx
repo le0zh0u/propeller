@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import HeroSection from '../sections/HeroSection';
+import TrustedBySection from '../sections/TrustedBySection';
 import AboutSection from '../sections/AboutSection';
 import ServicesSection from '../sections/ServicesSection';
 import PortfolioSection from '../sections/PortfolioSection';
@@ -23,6 +24,7 @@ export default function Home() {
   return (
     <>
       <HeroSection />
+      <TrustedBySection />
       <AboutSection />
       <ServicesSection />
       <PortfolioSection />

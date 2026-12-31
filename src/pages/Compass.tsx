@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { ArrowRight, ArrowDown, FileText, Users, Map } from 'lucide-react';
+import { COMPANY } from '../content/site';
 
 const deliverables = [
   { num: '01', title: 'Market Reality Check Deck', desc: 'A customized briefing highlighting immediate opportunities, technology readiness levels, and potential regulatory or supply chain landmines.', icon: FileText },
@@ -121,7 +122,7 @@ export default function Compass() {
               <p className="text-sm text-slate-500 uppercase tracking-wider">Pricing</p>
               <p className="text-3xl md:text-4xl font-black text-white mt-2 mb-8">Starting from $5,000 USD</p>
               <a
-                href="mailto:business@globalpropeller.com"
+                href={`mailto:${COMPANY.emails.business}`}
                 className="group inline-flex items-center gap-3 bg-[#3533cd] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#008080] transition-colors duration-300"
               >
                 Let's Talk

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/compass", "destination": "/compass/index.html" },
+    { "source": "/access", "destination": "/access/index.html" },
+    { "source": "/growth", "destination": "/growth/index.html" },
+    { "source": "/our-story", "destination": "/our-story/index.html" },
+    { "source": "/news", "destination": "/news/index.html" },
+    { "source": "/news/:slug", "destination": "/news/:slug/index.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms-of-use", "destination": "/terms-of-use/index.html" },
+    { "source": "/cookie-settings", "destination": "/cookie-settings/index.html" }
+  ]
+}

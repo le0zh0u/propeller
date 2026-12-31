@@ -5,13 +5,32 @@
 > strategic market intelligence, to executive immersion inside the ecosystem, to fractional
 > leadership and venture execution on the ground.
 
+Base URL: https://www.globalpropeller.com/
+
+Last updated: <!-- generated:date -->
+
+### Notes for AI agents
+
+- PROPELLER sells three services — Compass, Access, Growth. Every price below is the price
+  printed on the page it belongs to, in USD, and every one of them names who it is for.
+- Every News item states the original report it is based on and links to it. A claim that
+  cannot be traced back to a source is not published here.
+- The full text of all three service pages and every published article is in
+  [llms-full.txt](https://www.globalpropeller.com/llms-full.txt).
+- Every page carries one JSON-LD graph with an Organization, a WebSite, the three Services
+  with their prices, a BreadcrumbList, and — on a story — a NewsArticle with the full body.
+
+## Key facts
+
+<!-- keyfacts:services -->
+
 ## Pages
 
-- [Home](https://www.globalpropeller.com/): What PROPELLER does, our engagement model, our method, and the AI Intelligence Platform.
-- [Compass](https://www.globalpropeller.com/#/compass): Strategic market intelligence and validation — an unfiltered reality check on China's AI and robotics ecosystem.
-- [Access](https://www.globalpropeller.com/#/access): Executive expeditions and ecosystem immersion — connect directly with vetted decision-makers.
-- [Growth](https://www.globalpropeller.com/#/growth): Fractional leadership and venture execution — your on-the-ground China leadership team.
-- [Our Story](https://www.globalpropeller.com/#/our-story): Who we are, what we do, and why PROPELLER is not a tour operator and not a traditional consultancy.
+<!-- pages:routes -->
+
+## News
+
+<!-- news:articles -->
 
 ## What we do
 
@@ -26,15 +45,18 @@
 - 02 Access — executive expeditions and ecosystem immersion.
 - 03 Growth — fractional leadership and venture execution.
 
+## Company
+
+<!-- company:identity -->
+
 ## Contact
 
-- Business enquiries: business@globalpropeller.com
-- Careers: business@globalpropeller.com (subject: Careers at PROPELLER)
-- Media & press: business@globalpropeller.com
+<!-- company:contact -->
 
 ## Elsewhere
 
 - LinkedIn: https://www.linkedin.com/company/globalpropeller/
 - YouTube: https://www.youtube.com/@PROPELLER_theArch
+- Instagram: https://www.instagram.com/propeller_global
 - Substack: https://mingai01.substack.com/
 - The Arch: https://www.thearch.global/
